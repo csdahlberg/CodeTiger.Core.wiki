@@ -1,5 +1,3 @@
-## Threading Examples
-
 ### AsyncLazy\<T\>
 `AsyncLazy<T>` is an async-friendly variant of `Lazy<T>`:
 
