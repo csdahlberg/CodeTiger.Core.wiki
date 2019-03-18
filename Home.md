@@ -5,3 +5,4 @@ This project is licensed under the [[MIT license|License]].
 ## Examples
 
 * [[Threading Examples]]
+* [[Numeric Examples]]
