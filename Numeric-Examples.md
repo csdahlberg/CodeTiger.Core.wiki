@@ -1,5 +1,5 @@
 ### Bitmask
-`Bitmask` provides constants helpful when manipulating integer-based values, for example to get the upper or lower half of 
+`Bitmask` provides constants helpful when manipulating integer-based values, for example to get the upper or lower half of a 64-bit integer value.
 
 ```csharp
 long int64Value = int.MaxValue;
