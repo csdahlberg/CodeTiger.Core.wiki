@@ -7,3 +7,4 @@ This project is licensed under the [[MIT license|License]].
 * [[Threading Examples]]
 * [[Numeric Examples]]
 * [[Guard Method Examples]]
+* [[Extension Method Examples]]
